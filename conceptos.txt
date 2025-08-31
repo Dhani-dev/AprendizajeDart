@@ -1,0 +1,39 @@
+CLASE 28 JULIO
+- Dart es un lenguaje tipado
+- Siempre se usa ;
+- Para imprimir se usa print
+- Tiene varios tipos de variable: 
+    var y Dynamic - Son mutables y se pueden ir pasando a cualquier tipo como str, int, bool
+    const - No se puede cambiar es constante 
+    final - Inmutables
+    La diferencia entre final y const es el tiempo de ejecución, por ejemplo para saber el tiempo de ejecución de una variable declara con const ya se debe saber el valor, en cambio en el final se puede hacer en el tiempo de ejecución
+-Para permitir que algo sea nulo se usa ?
+-Para asegurar que el valor no es nulo se pone !
+-No se puede declarar un null dentro de una lista
+-Para poner una variable en un texto se pone $hola
+-Para realizar una operación en un texto se pone ${numero + 3}
+- ?? sirve para preguntar si es nulo y puede poner un valor por defecto
+-Set o conjunto solo recibe valores
+-map recibe clave valor
+-En el for se itera por posición y en el forEach como el valor como tal
+-Para llamar una función se usa llaves {}
+-Para llamar una variable se usa paréntesis ()
+-Para acceder solo a una variable de un map se usa corchete []
+var mayor = a > b ? a : b; //Si a es mayor que b retorna a y sino retorna b, a > b es la condición
+
+CLASE 30 JULIO 
+-Para hacer una función o metodo se pone void
+-Para llamar una función se pone la variable y punto .
+-Para que una variable sea privada se le pone guion bajo _
+-super se usa para llamar al constructor o a los métodos de la clase padre
+-@override es para sobreescribir o cambiar un método de la clase padre
+-mixin es una clase sin constructor, permite que varias clases compartan funcionalidades comunes
+-Cuando se hereda de un class se usa extends, cuando se hereda de un mixin se usa with y cuando se hereda de una abstract class se usa implements
+-Cuando se hereda de una clase con un constructor ya definido, en el nuevo constructor se debe inicializar todas esas variables así no se vayan a usar
+-Se puede heredar solo de una clase y crear cuantos mixin como quiera. Dart no permite herencia múltiple directa (heredar de varias clases al mismo tiempo)
+-Una clase abstracta se usa para definir qué métodos deben tener todas las subclases, pero sin necesariamente dar la implementación
+-Cuando una clase usa implements, se está comprometiendo a implementar todos los métodos de la interfaz/abstracta
+-Future se usa para métodos asincrónicos con async
+
+
+
